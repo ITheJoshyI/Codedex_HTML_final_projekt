@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Continental</title>
+    <header>
+        <img src="continental_borad_header.png" width="100%" height="150" id="header-img">
+        <div class="name_shortcut">
+            <h1>Continental</h1>
+            <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order_form">Order Form</a>
+            </nav>
+        </div>
+    </header>
+</head>
+<body>
+    <section>
+        <div class="menu_order_title">
+            <h2 id="menu">Menu</h2>
+        </div>
+        <article class="food_left">
+            <div class="framed_image">
+                <img src="https://image.deutschesee.de/public/thumbnail/41/91/c9/1732025920/Rotgarnelen-mit-Paprika-Aioli-auf-Knoblauch-Croutons-Rezept_1280x1280.jpg?ts=1732025966" width="420" height="350" id="red_parwns" alt="Red prawns with paprika aioli on garlic croutons">
+            </div>
+            <div class="text">
+                <h3>Red prawns with paprika aioli on garlic croutons</h3>
+                <p>Two beautiful red prawns on a crispy pedestal of toasted white bread, surrounded by spicy paprika aioli.</p>
+                <p><i>22.99$</i></p>
+            </div>
+        </article>
+        <br>
+        <article class="food_right">
+            <div class="text">
+                <h3>Guinea fowl with liquorice braised leeks, morels and rosemary</h3>
+                <p>The meat is roasted on the bone and paired with a sweet and warming shallot purée, leeks enhanced with the flavour of liquorice and textural morels.</p>
+                <p><i>29.99$</i></p>
+            </div>
+            <div class="framed_image">
+                <img src="https://media-cdn2.greatbritishchefs.com/media/fmmiktj1/img15771.whqc_900x600q90fpt463fpl456.webp" width="420" height="350" id="guinea_fowl" alt="Guinea fowl with liquorice braised leeks, morels and rosemary">
+            </div>
+        </article>
+        <br>
+        <article class="food_left">
+            <div class="framed_image">
+                <img src="https://media-cdn2.greatbritishchefs.com/media/351lqpi4/img21426.whqc_900x600q90fpt425fpl507.webp" width="420" height="350" id="thai_pineapple" alt="Thai green curried pineapple">
+            </div>
+            <div class="text">
+                <h3>Thai green curried pineapple</h3>
+                <p>The molecular pineapple dessert inspired by Thai green curry serves up a host of ingenious elements.</p>
+                <p><i>18.99$</i></p>
+            </div>
+        </article>
+    </section>
+    <section>
+        <div class="menu_order_title">
+            <h2 id="order_form">Place Your Order</h2>
+        </div>
+        <form action="/submite" method="post">
+            <div class="combain_order_sides">
+                <div class="order_section">
+                    <label for="preserve">Preserve:</label>
+                    <input type="number" id="preserve" name="preserve" min="0" value="0">
+                    <br><br>
+
+                    <label for="main">Main:</label>
+                    <input type="number" id="main" name="main" min="0" value="0">
+                    <br><br>
+
+                    <label for="dessert">Dessert:</label>
+                    <input type="number" id="dessert" name="dessert" min="0" value="0">
+                    <br><br>
+                </div>
+                <div class="sides_section">
+                    <label for="sides">Sides:<br>
+                        <input type="checkbox" name="sides" value="bread">bread
+                        <br>
+                        <input type="checkbox" name="sides" value="maneesh">Middle Eastern flatbread
+                        <br>
+                        <input type="checkbox" name="sides" value="confit_potatoes">Confit potatoes
+                        <br>
+                        <input type="checkbox" name="sides" value="hummus">Kale and Parmesan hummus
+                    </label>
+                </div>
+            </div>
+            <div class="requests_submit">
+                <br><br>
+                <div class="requests_section">
+                    <label for="requests">Requests:</label><br>
+                    <textarea id="requests" name="requests" cols="50" rows="4"></textarea>
+                </div>
+                <br><br>
+                <div class="submite_button">
+                    <input type="submit" value="Go to checkout">
+                </div>
+            </div>
+        </form>
+    </section>
+    <footer>
+        <img src="continental_borad_header.png" width="100%" height="150" id="header-img">
+        <p>&copy; Made with love by IJoshyI</p>
+    </footer>
+    
+</body>
+</html>
